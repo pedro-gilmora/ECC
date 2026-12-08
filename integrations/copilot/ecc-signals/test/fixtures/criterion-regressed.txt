@@ -1,0 +1,4 @@
+     Running benches/parse.rs (target\release\deps\parse-5d1c2b3a4e5f6a7b.exe)
+parse                   time:   [52.110 µs 52.402 µs 52.733 µs]
+                        change: [+9.2% +10.4% +11.5%] (p = 0.00 < 0.05)
+                        Performance has regressed.

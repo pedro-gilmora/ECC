@@ -1,0 +1,17 @@
+  Determinando los proyectos que se van a restaurar...
+  Todos los proyectos están actualizados para la restauración.
+  FxTests -> C:\Users\<user>\AppData\Local\Temp\es-fx\FxTests\bin\Debug\net11.0\FxTests.dll
+Serie de pruebas para C:\Users\<user>\AppData\Local\Temp\es-fx\FxTests\bin\Debug\net11.0\FxTests.dll (.NETCoreApp,Version=v11.0)
+1 archivos de prueba en total coincidieron con el patrón especificado.
+[xUnit.net 00:00:00.21]     FxTests.UnitTest1.Test2 [FAIL]
+  Con error FxTests.UnitTest1.Test2 [97 ms]
+  Mensaje de error:
+   Assert.Equal() Failure: Values differ
+Expected: 1
+Actual:   2
+  Seguimiento de la pila:
+     at FxTests.UnitTest1.Test2() in C:\Users\<user>\AppData\Local\Temp\es-fx\FxTests\UnitTest1.cs:line 11
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Con error! - Con error:     1, Superado:     1, Omitido:     0, Total:     2, Duración: 115 ms - FxTests.dll (net11.0)

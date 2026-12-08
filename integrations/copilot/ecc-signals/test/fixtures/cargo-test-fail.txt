@@ -1,0 +1,25 @@
+   Compiling fxl v0.1.0 (C:\Users\<user>\AppData\Local\Temp\es-fx\fxl)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.39s
+     Running unittests src\lib.rs (target\debug\deps\fxl-58f3af713623fcd9.exe)
+
+running 2 tests
+test tests::one ... ok
+test tests::two ... FAILED
+
+failures:
+
+---- tests::two stdout ----
+
+thread 'tests::two' (55940) panicked at src\lib.rs:6:16:
+assertion `left == right` failed
+  left: 2
+ right: 3
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    tests::two
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--lib`

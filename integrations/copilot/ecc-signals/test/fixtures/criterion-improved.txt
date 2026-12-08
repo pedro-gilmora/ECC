@@ -1,0 +1,5 @@
+     Running benches/parse.rs (target\release\deps\parse-5d1c2b3a4e5f6a7b.exe)
+Gnuplot not found, using plotters backend
+parse                   time:   [41.210 µs 41.502 µs 41.833 µs]
+                        change: [-13.1% -12.0% -10.9%] (p = 0.00 < 0.05)
+                        Performance has improved.

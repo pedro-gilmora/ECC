@@ -1,0 +1,7 @@
+  Determinando los proyectos que se van a restaurar...
+  Todos los proyectos están actualizados para la restauración.
+  FxTests -> C:\Users\<user>\AppData\Local\Temp\es-fx\FxTests\bin\Debug\net11.0\FxTests.dll
+Serie de pruebas para C:\Users\<user>\AppData\Local\Temp\es-fx\FxTests\bin\Debug\net11.0\FxTests.dll (.NETCoreApp,Version=v11.0)
+1 archivos de prueba en total coincidieron con el patrón especificado.
+
+Correctas! - Con error:     0, Superado:     1, Omitido:     0, Total:     1, Duración: 5 ms - FxTests.dll (net11.0)

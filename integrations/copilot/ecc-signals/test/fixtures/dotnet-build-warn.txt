@@ -1,0 +1,12 @@
+  Determinando los proyectos que se van a restaurar...
+  Todos los proyectos están actualizados para la restauración.
+C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\Program.cs(1,5): warning CS0168: La variable 'unused' se ha declarado pero nunca se usa [C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\Fx.csproj]
+  Fx -> C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\bin\Debug\net11.0\Fx.dll
+
+Compilación correcta.
+
+C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\Program.cs(1,5): warning CS0168: La variable 'unused' se ha declarado pero nunca se usa [C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\Fx.csproj]
+    1 Advertencia(s)
+    0 Errores
+
+Tiempo transcurrido 00:00:00.54

@@ -1,0 +1,11 @@
+  Determinando los proyectos que se van a restaurar...
+  Todos los proyectos están actualizados para la restauración.
+C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\Program.cs(1,9): error CS0029: No se puede convertir implícitamente el tipo 'string' en 'int' [C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\Fx.csproj]
+
+ERROR al compilar.
+
+C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\Program.cs(1,9): error CS0029: No se puede convertir implícitamente el tipo 'string' en 'int' [C:\Users\<user>\AppData\Local\Temp\es-fx\Fx\Fx.csproj]
+    0 Advertencia(s)
+    1 Errores
+
+Tiempo transcurrido 00:00:00.41
